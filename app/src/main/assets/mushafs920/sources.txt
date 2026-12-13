@@ -1,0 +1,49 @@
+# QUL bundle
+
+Downloaded from the Quranic Universal Library (QUL), https://qul.tarteel.ai.
+
+## Indopak 13 lines layout(Taj company)
+
+- Page: https://qul.tarteel.ai/resources/mushaf-layout/indopak-13-lines-layout-taj-company
+- `mushaf-layout/indopak-13-lines-layout-taj-company/pages.zip` (5.3 MB)
+- `mushaf-layout/indopak-13-lines-layout-taj-company/indopak-13-lines-taj-company.db.zip` (117.4 KB)
+
+## Indopak Nastaleeq script - Ayah by Ayah
+
+- Page: https://qul.tarteel.ai/resources/quran-script/indopak-nastaleeq-script-ayah-by-ayah
+- `quran-script/indopak-nastaleeq-script-ayah-by-ayah/indopak-nastaleeq.json.zip` (387.7 KB)
+- `quran-script/indopak-nastaleeq-script-ayah-by-ayah/indopak-nastaleeq.db.zip` (415.8 KB)
+
+## Indopak Nastaleeq script - Word by Word
+
+- Page: https://qul.tarteel.ai/resources/quran-script/indopak-nastaleeq-script-word-by-word
+- `quran-script/indopak-nastaleeq-script-word-by-word/indopak-nastaleeq.json.zip` (1.4 MB)
+- `quran-script/indopak-nastaleeq-script-word-by-word/indopak-nastaleeq.db.zip` (1.5 MB)
+
+## Indopak Nastaleeq font
+
+- Page: https://qul.tarteel.ai/resources/font/indopak-nastaleeq-font
+- `font/indopak-nastaleeq-font/font.ttf.zip` (107 KB)
+- `font/indopak-nastaleeq-font/font.woff.zip` (102.1 KB)
+- `font/indopak-nastaleeq-font/font.woff2.zip` (76.9 KB)
+
+# QUL bundle
+
+Downloaded from the Quranic Universal Library (QUL), https://qul.tarteel.ai.
+
+## Indopak 9 lines (Gaba)
+
+- Page: https://qul.tarteel.ai/resources/mushaf-layout/indopak-9-lines-gaba
+- `mushaf-layout/indopak-9-lines-gaba/pages.zip` (11.2 MB)
+- `mushaf-layout/indopak-9-lines-gaba/indopak-9-lines-gaba.db.zip` (175.7 KB)
+
+## Digital Khatt Indopak Script - Word by Word
+
+- Page: https://qul.tarteel.ai/resources/quran-script/digital-khatt-indopak-script-word-by-word
+- `quran-script/digital-khatt-indopak-script-word-by-word/digital-khatt-indopak.json.zip` (1.4 MB)
+- `quran-script/digital-khatt-indopak-script-word-by-word/digital-khatt-indopak.db.zip` (1.5 MB)
+
+## Digital Khatt Indopak font
+
+- Page: https://qul.tarteel.ai/resources/font/digital-khatt-indopak-font
+- `font/digital-khatt-indopak-font/DigitalKhattIndoPak.otf.zip` (251.2 KB)

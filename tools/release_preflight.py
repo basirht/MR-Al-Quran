@@ -4,12 +4,14 @@ from pathlib import Path
 import hashlib, json, re, sys
 from xml.etree import ElementTree as ET
 from verify_indopak import verify
+from prepare_mushafs920 import verify as verify_mushafs920
 ROOT = Path(__file__).resolve().parents[1]
 APP = ROOT / 'app'
 def require(ok, message):
     if not ok: raise ValueError(message)
 def main():
     verify()
+    verify_mushafs920()
     source = json.loads((ROOT/'tools/indopak-asset-hashes.json').read_text())
     raw = (APP/'src/main/res/raw/quran_hashes90.txt').read_bytes()
     expected = ''.join(f'{k}\t{v}\n' for k,v in sorted(source.items())).encode('ascii')
@@ -17,7 +19,7 @@ def main():
     java = (APP/'src/main/java/com/mrvisiontech/quran/QuranAssetAudit.java').read_text()
     require('"'+hashlib.sha256(raw).hexdigest()+'"' in java, 'Runtime manifest pin mismatch')
     gradle = (APP/'build.gradle').read_text()
-    require("applicationId 'com.mrvisiontech.quran'" in gradle and "versionCode 86; versionName '9.1.9'" in gradle, 'Release metadata mismatch')
+    require("applicationId 'com.mrvisiontech.quran'" in gradle and "versionCode 87; versionName '9.2.0'" in gradle, 'Release metadata mismatch')
     ns = '{http://schemas.android.com/apk/res/android}'
     manifest = ET.parse(APP/'src/main/AndroidManifest.xml').getroot()
     application = manifest.find('application')
