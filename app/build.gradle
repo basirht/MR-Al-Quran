@@ -1,6 +1,6 @@
 plugins { id 'com.android.application' }
 android { namespace 'com.mrvisiontech.quran'; compileSdk 35
- defaultConfig { applicationId 'com.mrvisiontech.quran'; minSdk 23; targetSdk 34; versionCode 83; versionName '9.1.6' }
+ defaultConfig { applicationId 'com.mrvisiontech.quran'; minSdk 23; targetSdk 34; versionCode 84; versionName '9.1.7' }
  def signingPath = System.getenv('QURAN_KEYSTORE_PATH')
  signingConfigs {
    release {
