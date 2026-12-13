@@ -44,6 +44,8 @@ jobs:
           curl --fail --location --retry 3 'https://raw.githubusercontent.com/google/fonts/main/ofl/tirobangla/OFL.txt' -o app/src/main/assets/bangla/6-OFL.txt
           curl --fail --location --retry 3 'https://raw.githubusercontent.com/google/fonts/main/ofl/galada/Galada-Regular.ttf' -o app/src/main/assets/bangla/7.ttf
           curl --fail --location --retry 3 'https://raw.githubusercontent.com/google/fonts/main/ofl/galada/OFL.txt' -o app/src/main/assets/bangla/7-OFL.txt
+      - name: Fetch additional licensed offline fonts
+        run: python3 tools/fetch_extra_fonts916.py
       - name: Verify private Indo-Pak build assets
         run: python3 tools/release_preflight.py
       - name: Build permanent signed release
@@ -75,9 +77,9 @@ jobs:
           signed=$(printf '%s\n' "$report" | sed -n 's/^.*Signer.*certificate SHA-256 digest: //p' | sort -u)
           [[ "$signed" == "$EXPECTED_CERT" ]] || { echo 'APK certificate mismatch.' >&2; exit 1; }
           mkdir -p dist
-          cp "$apk" dist/MR-Al-Quran-v9.1.5-signed.apk
+          cp "$apk" dist/MR-Al-Quran-v9.1.6-signed.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: MR-Al-Quran-v9.1.5-signed
+          name: MR-Al-Quran-v9.1.6-signed
           path: dist/*.apk
           if-no-files-found: error

@@ -17,7 +17,7 @@ def main():
     java = (APP/'src/main/java/com/mrvisiontech/quran/QuranAssetAudit.java').read_text()
     require('"'+hashlib.sha256(raw).hexdigest()+'"' in java, 'Runtime manifest pin mismatch')
     gradle = (APP/'build.gradle').read_text()
-    require("applicationId 'com.mrvisiontech.quran'" in gradle and "versionCode 82; versionName '9.1.5'" in gradle, 'Release metadata mismatch')
+    require("applicationId 'com.mrvisiontech.quran'" in gradle and "versionCode 83; versionName '9.1.6'" in gradle, 'Release metadata mismatch')
     ns = '{http://schemas.android.com/apk/res/android}'
     manifest = ET.parse(APP/'src/main/AndroidManifest.xml').getroot()
     application = manifest.find('application')
