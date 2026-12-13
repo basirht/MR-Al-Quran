@@ -70,3 +70,12 @@ def digital_khatt_preview():
 if __name__=='__main__':
     main()
     digital_khatt_preview()
+    # Optional Bengali fonts. Never silently label a fallback as an installed font.
+    try:
+        base='https://raw.githubusercontent.com/qnabangla/font-solaimanlipi/main/'
+        install('bangla/9',get(base+'SolaimanLipi.ttf'),get(base+'LICENSE'))
+    except Exception as exc:
+        print('Optional SolaimanLipi unavailable: '+str(exc))
+    # Siyam Rupali 1.070 is GPL-3.0, but the author's published editable
+    # source is named 1.064.vtp. Leave disabled pending matching source.
+    print('Siyam Rupali deferred: corresponding GPL source not verified')
