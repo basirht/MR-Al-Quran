@@ -1,0 +1,7 @@
+# 9.1.8 Royal Colorful Material Edition
+- Ten replacement application palettes with migration of legacy theme preferences; other preferences are preserved. New theme gallery has two-column color previews and selected border.
+- Colorful common navigation with per-tab icon/label, selected pill and indicator, accessibility state and responsive equal widths. Settings sections and icons use distinct color palettes and compact spacing.
+- Added Noto Nastaliq Urdu for decorative surah titles, build-time OFL download. Indo-Pak Font Library links to QUL resources; optional Digital Khatt title preview only after the published QUL file checksum and upstream OFL notice check. No alternative Quran-text pairing has been certified or enabled. The existing 610-page Mushaf is unchanged. Waqf Lazim requires its matching text, per Quran Foundation font rendering documentation.
+- Preserved permanent signing, application ID, original asset hash manifest, notes and bookmark storage. Existing fixed Islamic Mushaf ornaments remain unchanged; not every legacy illustration is recolored.
+- Source verification: Java syntax parsing only, release preflight and original Quran asset hashes. Full Android compile, download and UI testing require CI/device. Existing source differences 27:21 and 59:13 remain unchanged and require scholarly review.
+- Overlay on existing repository; original generated assets remain in repository. No font binaries distributed in ZIP.

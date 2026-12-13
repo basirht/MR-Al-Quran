@@ -5,7 +5,7 @@ No runtime downloads, no credentials, and no changes to Indo-Pak assets.
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import quote
-import time, io, zipfile
+import time, io, zipfile, hashlib
 
 ASSETS=Path(__file__).resolve().parents[1]/'app/src/main/assets'
 BASE='https://raw.githubusercontent.com/google/fonts/main/ofl/'
@@ -18,6 +18,7 @@ FONTS=[
  ('amiri','Amiri-Regular.ttf','calligraphy/1'),
  ('reemkufi','ReemKufi[wght].ttf','calligraphy/2'),
  ('gulzar','Gulzar-Regular.ttf','calligraphy/3'),
+ ('notonastaliqurdu','NotoNastaliqUrdu[wght].ttf','calligraphy/4'),
 ]
 
 def get(url):
@@ -55,4 +56,17 @@ def main():
         if len(license)!=1: raise ValueError('Kalpurush license not found')
         install('bangla/8',z.read(candidates[0]),z.read(license[0]))
 
-if __name__=='__main__': main()
+def digital_khatt_preview():
+    # Optional, preview only; never silently substitute the original Quran font.
+    try:
+        data=get('https://static-cdn.tarteel.ai/qul/fonts/dk/DigitalKhattIndoPak.otf')
+        if hashlib.md5(data).hexdigest()!='748ab21a05917b46daafffa3e6b5d487':
+            raise ValueError('QUL published file checksum mismatch')
+        notice=get('https://raw.githubusercontent.com/DigitalKhatt/indopakfont/main/LICENSE')
+        install('calligraphy/digital-khatt-preview',data,notice)
+    except Exception as exc:
+        print('Optional Digital Khatt preview unavailable: '+str(exc))
+
+if __name__=='__main__':
+    main()
+    digital_khatt_preview()
